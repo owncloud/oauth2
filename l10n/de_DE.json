@@ -1,7 +1,7 @@
 { "translations": {
     "The application \"{app}\" is requesting access to your account. To authorize it, please log in first." : "Die Anwendung \"{app}\" erfordert den Zugriff auf Ihr Konto. Zur Genehmigung bitte erst anmelden.",
     "Deleting..." : "Lösche...",
-    "Saving..." : "Speichervorgang…",
+    "Saving..." : "Speichern …",
     "Name must not be empty" : "Name darf nicht leer sein",
     "Redirect URI must not be empty" : "Umgeleitete URI darf nicht leer sein",
     "Redirect URI must be a valid URL" : "Umgeleitete URI muss eine gültige URL sein",
@@ -23,7 +23,7 @@
     "Name" : "Name",
     "Redirection URI" : "URI weiterleiten",
     "Client Identifier" : "Client ID",
-    "Secret" : "Geheime Zeichenkette",
+    "Secret" : "Secret",
     "Subdomains allowed" : "Subdomains erlaubt",
     "Trusted client" : "Vertrauenswürdiger Client",
     "Add client" : "Client hinzufügen",

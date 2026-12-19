@@ -22,7 +22,7 @@ OC.L10N.register(
     "OAuth 2.0" : "OAuth 2.0",
     "Registered clients" : "Клиенты с доступом",
     "No clients registered." : "Клиенты с доступом отсутствуют.",
-    "Name" : "Название",
+    "Name" : "Имя",
     "Redirection URI" : "Адрес для перенаправления",
     "Client Identifier" : "Идентификатор клиента",
     "Secret" : "Секрет",

@@ -30,7 +30,7 @@ OC.L10N.register(
     "Trusted client" : "已信任的客户端",
     "Add client" : "新增用戶",
     "Allow subdomains" : "允許子網域",
-    "Add" : "增加",
+    "Add" : "加入",
     "Authorized Applications" : "驗證應用程式",
     "No applications authorized." : "沒有應用程式已驗證。",
     "Are you sure you want to delete this item?" : "您確定要刪除這個項目嗎?",

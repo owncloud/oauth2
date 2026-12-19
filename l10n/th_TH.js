@@ -22,7 +22,7 @@ OC.L10N.register(
     "OAuth 2.0" : "OAuth 2.0",
     "Registered clients" : "ไคลเอนต์ที่ลงทะเบียนแล้ว",
     "No clients registered." : "ไม่มีไคลเอนต์ที่ลงทะเบียน",
-    "Name" : "ชื่อ",
+    "Name" : "ชื่อไฟล์",
     "Redirection URI" : "URI สำหรับเปลี่ยนเส้นทาง",
     "Client Identifier" : "รหัสประจำตัวไคลเอนต์",
     "Secret" : "รหัสลับ",
