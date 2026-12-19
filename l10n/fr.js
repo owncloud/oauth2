@@ -3,7 +3,7 @@ OC.L10N.register(
     {
     "The application \"{app}\" is requesting access to your account. To authorize it, please log in first." : "L'application \"{app}\" est nécessaire pour accéder à votre compte. Pour l'autoriser, veuillez d'abord vous connecter.",
     "Deleting..." : "Suppression en cours ...",
-    "Saving..." : "Enregistrement...",
+    "Saving..." : "Enregistrement…",
     "Name must not be empty" : "Le nom est obligatoire",
     "Name %s already exists" : "Le nom %s  existe déjà",
     "The application was authorized successfully. You can now close this window." : "L'application a été autorisée avec succès. Vous pouvez maintenant fermer la fenêtre.",

@@ -22,7 +22,7 @@ OC.L10N.register(
     "OAuth 2.0" : "OAuth 2.0",
     "Registered clients" : "تىزىملاتقان خېرىدارلار",
     "No clients registered." : "ھېچقانداق خېرىدار تىزىملاتمىغان.",
-    "Name" : "ئاتى",
+    "Name" : "ئىسمى",
     "Redirection URI" : "قايتا نىشانلاش URI",
     "Client Identifier" : "Client Identifier",
     "Secret" : "مەخپىي",

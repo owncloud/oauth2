@@ -30,7 +30,7 @@ OC.L10N.register(
     "Trusted client" : "Klient i besuar",
     "Add client" : "Shtoni klient",
     "Allow subdomains" : "Lejo nënpërkatësi",
-    "Add" : "Shtoje",
+    "Add" : "Shtoni",
     "Authorized Applications" : "Aplikacione të Autorizuar",
     "No applications authorized." : "S’ka aplikacione të autorizuar.",
     "Are you sure you want to delete this item?" : "Jeni i sigurt se doni të fshihet ky objekt?",

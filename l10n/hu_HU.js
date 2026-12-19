@@ -3,7 +3,7 @@ OC.L10N.register(
     {
     "The application \"{app}\" is requesting access to your account. To authorize it, please log in first." : "\"{app}\" alkalmazás hozzáférést kér fiókjához. Engedélyezéséhez jelentkezzen be először.",
     "Deleting..." : "Törlés...",
-    "Saving..." : "Mentés...",
+    "Saving..." : "Mentés…",
     "Name must not be empty" : "A név nem lehet üres",
     "Redirect URI must not be empty" : "Az átirányítási URI nem lehet üres",
     "Redirect URI must be a valid URL" : "Az átirányítási URI érvényes URL kell legyen",
