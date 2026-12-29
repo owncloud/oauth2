@@ -11,7 +11,7 @@ OC.L10N.register(
     "Cannot set localhost as trusted." : "Kan inte sätta localhost som betrodd.",
     "Client id must be a number" : "Klient id måste vara ett nummer",
     "The application was authorized successfully. You can now close this window." : "Appen har auktoriserats. Du kan nu stänga det här fönstret.",
-    "Request not valid" : "Förfrågan ej giltig",
+    "Request not valid" : "Begäran är ogiltig",
     "This request is not valid. Please contact the administrator if this error persists." : "Förfrågningen är inte giltig. Var vänlig kontakta administratören om det här felet kvarstår.",
     "This request is not valid. Please contact the administrator of “%s” if this error persists." : "Begäran är inte giltig. Kontakta administratören för \"%s\" om felet kvarstår.",
     "The “%s“ application would like permission to access your account" : "Appen \"%s\" vill ha behörighet att få åtkomst till ditt konto",
